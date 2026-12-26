@@ -1,0 +1,2 @@
+id,area,check,status,note
+ENG015,Live,Real OpenAI-compatible chat call,blocked,missing OPENROUTER_API_KEY (or AI_API_KEY) in environment
